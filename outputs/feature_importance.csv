@@ -1,0 +1,17 @@
+feature,importance
+num__tenure,0.3022326169513753
+num__usage_monthly,0.19936565114900573
+num__monthly_charges,0.18819611129185557
+num__complaints,0.06759494187619032
+num__late_payments,0.040257103492238315
+cat__contract_Mensal,0.02466754638084587
+cat__payment_method_Boleto,0.022691302363338422
+cat__internet_service_Fibra,0.020806804386834056
+cat__payment_method_Débito automático,0.020562893965578213
+cat__internet_service_DSL,0.020226082230336413
+cat__payment_method_Cartão,0.019207789066893067
+cat__tech_support_Sim,0.01791761366678364
+cat__tech_support_Não,0.017330659708676296
+cat__contract_1 ano,0.015814475012764867
+cat__internet_service_Sem internet,0.012150205373566564
+cat__contract_2 anos,0.010978203083717298
